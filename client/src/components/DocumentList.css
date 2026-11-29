@@ -1,0 +1,70 @@
+.document-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.document-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.document-card:hover {
+  border-color: #3399ff;
+  box-shadow: 0 2px 8px rgba(51, 153, 255, 0.15);
+  transform: translateY(-2px);
+}
+
+.document-title {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.25rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.document-description {
+  margin: 0 0 1rem 0;
+  color: #666;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.document-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.document-date {
+  font-size: 0.875rem;
+  color: #999;
+}
+
+.no-documents {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #666;
+}
+
+.no-documents p {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .document-card {
+    padding: 1rem;
+  }
+  
+  .document-title {
+    font-size: 1.1rem;
+  }
+  
+  .document-description {
+    font-size: 0.9rem;
+  }
+}
