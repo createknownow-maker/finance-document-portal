@@ -11,9 +11,20 @@ app.get('/api/categories', (req, res) => {
   res.json(categories)
 })
 
-// Get all documents (optionally filtered by category)
+// Get all available tags
+app.get('/api/tags', (req, res) => {
+  const allTags = new Set()
+  documents.forEach(doc => {
+    if (doc.tags) {
+      doc.tags.forEach(tag => allTags.add(tag))
+    }
+  })
+  res.json(Array.from(allTags).sort())
+})
+
+// Get all documents (optionally filtered by category, search, and tags)
 app.get('/api/documents', (req, res) => {
-  const { category, search } = req.query
+  const { category, search, tags } = req.query
   
   let filteredDocs = documents
   
@@ -31,13 +42,23 @@ app.get('/api/documents', (req, res) => {
     )
   }
   
+  // Filter by tags if provided (supports multiple tags)
+  if (tags) {
+    const selectedTags = Array.isArray(tags) ? tags : [tags]
+    filteredDocs = filteredDocs.filter(doc => 
+      selectedTags.every(tag => doc.tags && doc.tags.includes(tag))
+    )
+  }
+  
   // Return documents without full content (for list view)
   const docList = filteredDocs.map(doc => ({
     id: doc.id,
     category: doc.category,
     title: doc.title,
     description: doc.description,
-    lastUpdated: doc.lastUpdated
+    lastUpdated: doc.lastUpdated,
+    tags: doc.tags,
+    accessLevel: doc.accessLevel
   }))
   
   res.json(docList)

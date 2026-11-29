@@ -18,11 +18,42 @@
   transform: translateY(-2px);
 }
 
+.document-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
 .document-title {
-  margin: 0 0 0.75rem 0;
+  margin: 0;
   font-size: 1.25rem;
   color: #333;
   font-weight: 600;
+  flex: 1;
+}
+
+.access-badge {
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.access-badge.internal {
+  background: #e3f2fd;
+  color: #1976d2;
+  border: 1px solid #1976d2;
+}
+
+.access-badge.restricted {
+  background: #ffebee;
+  color: #c62828;
+  border: 1px solid #c62828;
 }
 
 .document-description {
@@ -30,6 +61,22 @@
   color: #666;
   line-height: 1.5;
   font-size: 0.95rem;
+}
+
+.document-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.document-tag {
+  padding: 0.25rem 0.6rem;
+  font-size: 0.8rem;
+  background: #f0f0f0;
+  color: #555;
+  border-radius: 12px;
+  border: 1px solid #ddd;
 }
 
 .document-meta {

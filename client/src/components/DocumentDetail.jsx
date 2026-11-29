@@ -58,8 +58,20 @@ function DocumentDetail({ documentId, onClose }) {
         </div>
       </div>
       <div className="document-detail-content">
-        <h1>{document.title}</h1>
+        <div className="document-title-section">
+          <h1>{document.title}</h1>
+          <span className={`access-badge ${document.accessLevel === 'Restricted' ? 'restricted' : 'internal'}`}>
+            {document.accessLevel}
+          </span>
+        </div>
         <p className="document-detail-description">{document.description}</p>
+        {document.tags && document.tags.length > 0 && (
+          <div className="document-detail-tags">
+            {document.tags.map(tag => (
+              <span key={tag} className="document-detail-tag">{tag}</span>
+            ))}
+          </div>
+        )}
         <div className="document-body">
           <pre>{document.content}</pre>
         </div>

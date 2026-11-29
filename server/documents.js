@@ -7,6 +7,8 @@ export const documents = [
     title: 'Fixed Asset Capitalization Policy',
     description: 'Guidelines for determining when expenditures should be capitalized as fixed assets versus expensed immediately',
     lastUpdated: '2024-01-15',
+    tags: ['Fixed Assets', 'Controls'],
+    accessLevel: 'Internal Only',
     content: `# Fixed Asset Capitalization Policy
 
 ## Purpose
@@ -60,6 +62,8 @@ This policy is reviewed annually and updated as needed to reflect changes in acc
     title: 'Expense Approval Policy',
     description: 'Authorization limits and approval workflow for business expenses and reimbursements',
     lastUpdated: '2024-02-20',
+    tags: ['Expenses', 'Controls'],
+    accessLevel: 'Internal Only',
     content: `# Expense Approval Policy
 
 ## Purpose
@@ -123,6 +127,8 @@ Violations may result in:
     title: 'Revenue Recognition Policy',
     description: 'Standards for recognizing revenue in accordance with accounting principles and regulatory requirements',
     lastUpdated: '2024-01-10',
+    tags: ['Reporting', 'Controls', 'Audit'],
+    accessLevel: 'Restricted',
     content: `# Revenue Recognition Policy
 
 ## Purpose
@@ -196,6 +202,8 @@ All related party revenue requires:
     title: 'Accounts Payable Policy',
     description: 'Procedures for processing vendor invoices, payment terms, and maintaining vendor relationships',
     lastUpdated: '2024-03-05',
+    tags: ['Expenses', 'Controls'],
+    accessLevel: 'Internal Only',
     content: `# Accounts Payable Policy
 
 ## Purpose
@@ -299,6 +307,8 @@ Process:
     title: 'Month-End Close Procedure',
     description: 'Step-by-step process for completing monthly financial close activities and reporting',
     lastUpdated: '2024-02-28',
+    tags: ['Month-End', 'Reporting'],
+    accessLevel: 'Internal Only',
     content: `# Month-End Close Procedure
 
 ## Overview
@@ -454,6 +464,8 @@ Each reconciliation must include:
     title: 'Fixed Asset Disposal Procedure',
     description: 'Process for retiring, selling, or disposing of fixed assets and recording gains or losses',
     lastUpdated: '2024-01-25',
+    tags: ['Fixed Assets', 'Controls'],
+    accessLevel: 'Internal Only',
     content: `# Fixed Asset Disposal Procedure
 
 ## Purpose
@@ -648,6 +660,8 @@ Retention period: 7 years
     title: 'Bank Reconciliation Procedure',
     description: 'Detailed steps for performing and reviewing monthly bank account reconciliations',
     lastUpdated: '2024-03-10',
+    tags: ['Month-End', 'Controls'],
+    accessLevel: 'Internal Only',
     content: `# Bank Reconciliation Procedure
 
 ## Purpose
@@ -901,6 +915,8 @@ Difference (should be zero)      $      0.00
     title: 'Journal Entry Procedure',
     description: 'Standards for preparing, reviewing, and approving journal entries in the general ledger',
     lastUpdated: '2024-02-15',
+    tags: ['Month-End', 'Controls'],
+    accessLevel: 'Internal Only',
     content: `# Journal Entry Procedure
 
 ## Purpose
@@ -1175,6 +1191,8 @@ Periodic testing of:
     title: 'Monthly Close Checklist',
     description: 'Comprehensive checklist of all tasks required to complete the monthly financial close',
     lastUpdated: '2024-03-01',
+    tags: ['Month-End', 'Controls'],
+    accessLevel: 'Internal Only',
     content: `# Monthly Close Checklist
 
 ## Instructions
@@ -1510,6 +1528,8 @@ Periodic testing of:
     title: 'Depreciation Review Checklist',
     description: 'Quality control checklist for reviewing monthly depreciation calculations and fixed asset records',
     lastUpdated: '2024-02-20',
+    tags: ['Month-End', 'Fixed Assets', 'Controls'],
+    accessLevel: 'Internal Only',
     content: `# Depreciation Review Checklist
 
 ## Purpose
@@ -1852,6 +1872,8 @@ Suggested improvements:
     title: 'Revenue Recognition Checklist',
     description: 'Controls checklist to ensure revenue is recognized properly and in compliance with accounting standards',
     lastUpdated: '2024-03-05',
+    tags: ['Month-End', 'Reporting', 'Controls'],
+    accessLevel: 'Restricted',
     content: `# Revenue Recognition Checklist
 
 ## Purpose
@@ -2302,6 +2324,8 @@ Document any unusual items or issues:
     title: 'Account Reconciliation Workpaper',
     description: 'Standard template for documenting balance sheet account reconciliations for internal and external audit',
     lastUpdated: '2024-02-10',
+    tags: ['Audit', 'Controls', 'Month-End'],
+    accessLevel: 'Restricted',
     content: `# Account Reconciliation Workpaper
 
 ## Workpaper Information
@@ -2631,6 +2655,8 @@ _______________________________________________
     title: 'Audit Sample Selection Workpaper',
     description: 'Documentation for audit sample selection methodology, population definition, and sample testing results',
     lastUpdated: '2024-03-15',
+    tags: ['Audit', 'Controls'],
+    accessLevel: 'Restricted',
     content: `# Audit Sample Selection Workpaper
 
 ## Workpaper Information

@@ -26,8 +26,20 @@ function DocumentList({ documents, onDocumentSelect }) {
           className="document-card"
           onClick={() => onDocumentSelect(doc.id)}
         >
-          <h3 className="document-title">{doc.title}</h3>
+          <div className="document-header">
+            <h3 className="document-title">{doc.title}</h3>
+            <span className={`access-badge ${doc.accessLevel === 'Restricted' ? 'restricted' : 'internal'}`}>
+              {doc.accessLevel}
+            </span>
+          </div>
           <p className="document-description">{doc.description}</p>
+          {doc.tags && doc.tags.length > 0 && (
+            <div className="document-tags">
+              {doc.tags.map(tag => (
+                <span key={tag} className="document-tag">{tag}</span>
+              ))}
+            </div>
+          )}
           <div className="document-meta">
             <span className="document-date">Last updated: {formatDate(doc.lastUpdated)}</span>
           </div>

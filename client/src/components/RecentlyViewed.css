@@ -1,0 +1,48 @@
+.recently-viewed {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 4px;
+  border: 1px solid #e1e4e8;
+}
+
+.recently-viewed h3 {
+  margin: 0 0 0.75rem 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #24292e;
+}
+
+.recent-docs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.recent-doc-item {
+  padding: 0.75rem;
+  background: white;
+  border: 1px solid #d1d5da;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.recent-doc-item:hover {
+  border-color: #0366d6;
+  box-shadow: 0 2px 4px rgba(3, 102, 214, 0.1);
+  transform: translateX(2px);
+}
+
+.recent-doc-title {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #24292e;
+  margin-bottom: 0.25rem;
+}
+
+.recent-doc-category {
+  font-size: 0.8rem;
+  color: #586069;
+  text-transform: capitalize;
+}
