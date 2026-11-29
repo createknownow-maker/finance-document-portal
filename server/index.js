@@ -33,12 +33,13 @@ app.get('/api/documents', (req, res) => {
     filteredDocs = filteredDocs.filter(doc => doc.category === category)
   }
   
-  // Filter by search term if provided
+  // Filter by search term if provided (searches title, description, and full content)
   if (search) {
     const searchLower = search.toLowerCase()
     filteredDocs = filteredDocs.filter(doc => 
       doc.title.toLowerCase().includes(searchLower) ||
-      doc.description.toLowerCase().includes(searchLower)
+      doc.description.toLowerCase().includes(searchLower) ||
+      (doc.content && doc.content.toLowerCase().includes(searchLower))
     )
   }
   

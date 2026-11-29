@@ -21,6 +21,7 @@
   cursor: pointer;
   padding: 0.5rem 0;
   margin-bottom: 0.75rem;
+  margin-right: 1rem;
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -30,6 +31,26 @@
 
 .back-button:hover {
   color: #0066cc;
+}
+
+.download-button {
+  background: #4caf50;
+  border: none;
+  color: white;
+  font-size: 0.95rem;
+  cursor: pointer;
+  padding: 0.6rem 1.2rem;
+  margin-bottom: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.download-button:hover {
+  background: #45a049;
 }
 
 .document-detail-meta {
@@ -112,6 +133,56 @@
   border-radius: 12px;
   border: 1px solid #ddd;
   font-weight: 500;
+}
+
+.version-history {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.version-history h2 {
+  font-size: 1.3rem;
+  color: #333;
+  margin: 0 0 1rem 0;
+  font-weight: 600;
+}
+
+.version-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.version-item {
+  padding: 0.75rem 1rem;
+  background: #f8f9fa;
+  border-left: 3px solid #3399ff;
+  border-radius: 4px;
+}
+
+.version-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.4rem;
+}
+
+.version-number {
+  font-weight: 600;
+  color: #3399ff;
+  font-size: 0.95rem;
+}
+
+.version-date {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.version-note {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.5;
 }
 
 .document-body {

@@ -1,0 +1,67 @@
+.export-log {
+  margin-bottom: 1.5rem;
+  border: 1px solid #e1e4e8;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.export-log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #f6f8fa;
+  cursor: pointer;
+  user-select: none;
+  border-bottom: 1px solid #e1e4e8;
+}
+
+.export-log-header:hover {
+  background: #f0f2f5;
+}
+
+.export-log-header h3 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #24292e;
+}
+
+.toggle-button {
+  background: none;
+  border: none;
+  font-size: 0.9rem;
+  color: #586069;
+  cursor: pointer;
+  padding: 0.25rem;
+}
+
+.export-log-list {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.export-log-item {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e1e4e8;
+}
+
+.export-log-item:last-child {
+  border-bottom: none;
+}
+
+.export-log-item:hover {
+  background: #f6f8fa;
+}
+
+.export-log-title {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #24292e;
+  margin-bottom: 0.25rem;
+}
+
+.export-log-time {
+  font-size: 0.8rem;
+  color: #586069;
+}

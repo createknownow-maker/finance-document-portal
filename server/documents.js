@@ -9,6 +9,10 @@ export const documents = [
     lastUpdated: '2024-01-15',
     tags: ['Fixed Assets', 'Controls'],
     accessLevel: 'Internal Only',
+    versionHistory: [
+      { version: 'v1.0', date: '2023-06-10', note: 'Initial policy draft and approval' },
+      { version: 'v2.0', date: '2024-01-15', note: 'Updated capitalization thresholds and asset categories' }
+    ],
     content: `# Fixed Asset Capitalization Policy
 
 ## Purpose
@@ -64,6 +68,11 @@ This policy is reviewed annually and updated as needed to reflect changes in acc
     lastUpdated: '2024-02-20',
     tags: ['Expenses', 'Controls'],
     accessLevel: 'Internal Only',
+    versionHistory: [
+      { version: 'v1.0', date: '2023-08-05', note: 'Initial policy establishment' },
+      { version: 'v1.1', date: '2023-11-20', note: 'Added travel expense guidelines' },
+      { version: 'v2.0', date: '2024-02-20', note: 'Revised approval limits and updated per diem rates' }
+    ],
     content: `# Expense Approval Policy
 
 ## Purpose
@@ -129,6 +138,10 @@ Violations may result in:
     lastUpdated: '2024-01-10',
     tags: ['Reporting', 'Controls', 'Audit'],
     accessLevel: 'Restricted',
+    versionHistory: [
+      { version: 'v1.0', date: '2023-01-05', note: 'Initial revenue recognition standards' },
+      { version: 'v2.0', date: '2024-01-10', note: 'Updated for new accounting standards compliance' }
+    ],
     content: `# Revenue Recognition Policy
 
 ## Purpose
@@ -204,6 +217,11 @@ All related party revenue requires:
     lastUpdated: '2024-03-05',
     tags: ['Expenses', 'Controls'],
     accessLevel: 'Internal Only',
+    versionHistory: [
+      { version: 'v1.0', date: '2023-05-15', note: 'Initial AP policy framework' },
+      { version: 'v1.1', date: '2023-10-01', note: 'Added electronic payment procedures' },
+      { version: 'v2.0', date: '2024-03-05', note: 'Enhanced vendor management and 1099 reporting requirements' }
+    ],
     content: `# Accounts Payable Policy
 
 ## Purpose
@@ -309,6 +327,10 @@ Process:
     lastUpdated: '2024-02-28',
     tags: ['Month-End', 'Reporting'],
     accessLevel: 'Internal Only',
+    versionHistory: [
+      { version: 'v1.0', date: '2023-07-01', note: 'Initial close procedure documentation' },
+      { version: 'v2.0', date: '2024-02-28', note: 'Streamlined timeline and added quality checks' }
+    ],
     content: `# Month-End Close Procedure
 
 ## Overview
@@ -466,6 +488,10 @@ Each reconciliation must include:
     lastUpdated: '2024-01-25',
     tags: ['Fixed Assets', 'Controls'],
     accessLevel: 'Internal Only',
+    versionHistory: [
+      { version: 'v1.0', date: '2023-06-15', note: 'Initial asset disposal procedure' },
+      { version: 'v1.1', date: '2024-01-25', note: 'Added IT asset data security requirements' }
+    ],
     content: `# Fixed Asset Disposal Procedure
 
 ## Purpose
@@ -662,6 +688,10 @@ Retention period: 7 years
     lastUpdated: '2024-03-10',
     tags: ['Month-End', 'Controls'],
     accessLevel: 'Internal Only',
+    versionHistory: [
+      { version: 'v1.0', date: '2023-04-10', note: 'Initial bank reconciliation procedure' },
+      { version: 'v2.0', date: '2024-03-10', note: 'Enhanced controls and updated electronic banking procedures' }
+    ],
     content: `# Bank Reconciliation Procedure
 
 ## Purpose
@@ -917,6 +947,11 @@ Difference (should be zero)      $      0.00
     lastUpdated: '2024-02-15',
     tags: ['Month-End', 'Controls'],
     accessLevel: 'Internal Only',
+    versionHistory: [
+      { version: 'v1.0', date: '2023-03-01', note: 'Initial journal entry standards' },
+      { version: 'v1.1', date: '2023-09-15', note: 'Added materiality thresholds' },
+      { version: 'v2.0', date: '2024-02-15', note: 'Updated approval workflows and documentation requirements' }
+    ],
     content: `# Journal Entry Procedure
 
 ## Purpose
@@ -1193,6 +1228,10 @@ Periodic testing of:
     lastUpdated: '2024-03-01',
     tags: ['Month-End', 'Controls'],
     accessLevel: 'Internal Only',
+    versionHistory: [
+      { version: 'v1.0', date: '2023-07-05', note: 'Initial comprehensive close checklist' },
+      { version: 'v2.0', date: '2024-03-01', note: 'Added post-close activities and continuous improvement section' }
+    ],
     content: `# Monthly Close Checklist
 
 ## Instructions
@@ -1530,6 +1569,10 @@ Periodic testing of:
     lastUpdated: '2024-02-20',
     tags: ['Month-End', 'Fixed Assets', 'Controls'],
     accessLevel: 'Internal Only',
+    versionHistory: [
+      { version: 'v1.0', date: '2023-06-20', note: 'Initial depreciation review checklist' },
+      { version: 'v1.1', date: '2024-02-20', note: 'Added tax depreciation reconciliation section' }
+    ],
     content: `# Depreciation Review Checklist
 
 ## Purpose
@@ -1874,6 +1917,10 @@ Suggested improvements:
     lastUpdated: '2024-03-05',
     tags: ['Month-End', 'Reporting', 'Controls'],
     accessLevel: 'Restricted',
+    versionHistory: [
+      { version: 'v1.0', date: '2023-01-10', note: 'Initial revenue recognition checklist' },
+      { version: 'v2.0', date: '2024-03-05', note: 'Updated for new accounting standards and added variable consideration guidance' }
+    ],
     content: `# Revenue Recognition Checklist
 
 ## Purpose
@@ -2326,6 +2373,10 @@ Document any unusual items or issues:
     lastUpdated: '2024-02-10',
     tags: ['Audit', 'Controls', 'Month-End'],
     accessLevel: 'Restricted',
+    versionHistory: [
+      { version: 'v1.0', date: '2023-02-01', note: 'Initial audit workpaper template' },
+      { version: 'v2.0', date: '2024-02-10', note: 'Enhanced documentation requirements and added risk assessment section' }
+    ],
     content: `# Account Reconciliation Workpaper
 
 ## Workpaper Information
@@ -2657,6 +2708,10 @@ _______________________________________________
     lastUpdated: '2024-03-15',
     tags: ['Audit', 'Controls'],
     accessLevel: 'Restricted',
+    versionHistory: [
+      { version: 'v1.0', date: '2023-03-01', note: 'Initial sample selection template' },
+      { version: 'v1.1', date: '2024-03-15', note: 'Added statistical sampling guidance and updated testing procedures' }
+    ],
     content: `# Audit Sample Selection Workpaper
 
 ## Workpaper Information

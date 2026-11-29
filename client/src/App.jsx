@@ -5,6 +5,7 @@ import DocumentList from './components/DocumentList'
 import DocumentDetail from './components/DocumentDetail'
 import TagFilter from './components/TagFilter'
 import RecentlyViewed from './components/RecentlyViewed'
+import ExportLog from './components/ExportLog'
 import './App.css'
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
   const [selectedTags, setSelectedTags] = useState([])
   const [selectedDocumentId, setSelectedDocumentId] = useState(null)
   const [recentlyViewed, setRecentlyViewed] = useState([])
+  const [exportLog, setExportLog] = useState([])
 
   // Load recently viewed from localStorage on mount
   useEffect(() => {
@@ -84,6 +86,15 @@ function App() {
     setSelectedDocumentId(null)
   }
 
+  const handleDownload = (document) => {
+    // Add to export log (session-only, no backend call)
+    const exportEntry = {
+      title: document.title,
+      timestamp: new Date().toISOString()
+    }
+    setExportLog(prev => [exportEntry, ...prev])
+  }
+
   return (
     <div className="app">
       {/* Header - Theme B: EPAM blue */}
@@ -123,6 +134,7 @@ function App() {
             <DocumentDetail 
               documentId={selectedDocumentId}
               onClose={handleCloseDocument}
+              onDownload={handleDownload}
             />
           ) : (
             // Show document list view
@@ -135,6 +147,7 @@ function App() {
                 selectedTags={selectedTags}
                 onTagsChange={setSelectedTags}
               />
+              <ExportLog exportLog={exportLog} />
               <RecentlyViewed 
                 recentDocs={recentlyViewed}
                 onDocumentSelect={handleDocumentSelect}

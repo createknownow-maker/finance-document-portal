@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import './DocumentDetail.css'
 
-function DocumentDetail({ documentId, onClose }) {
+function DocumentDetail({ documentId, onClose, onDownload }) {
   const [document, setDocument] = useState(null)
   const [loading, setLoading] = useState(true)
 
@@ -20,6 +20,12 @@ function DocumentDetail({ documentId, onClose }) {
         })
     }
   }, [documentId])
+
+  const handleDownload = () => {
+    if (document && onDownload) {
+      onDownload(document)
+    }
+  }
 
   if (loading) {
     return (
@@ -52,6 +58,9 @@ function DocumentDetail({ documentId, onClose }) {
         <button className="back-button" onClick={onClose}>
           ← Back to Documents
         </button>
+        <button className="download-button" onClick={handleDownload}>
+          📥 Download Document
+        </button>
         <div className="document-detail-meta">
           <span className="document-category">{document.category}</span>
           <span className="document-updated">Last updated: {formatDate(document.lastUpdated)}</span>
@@ -72,6 +81,24 @@ function DocumentDetail({ documentId, onClose }) {
             ))}
           </div>
         )}
+        
+        {document.versionHistory && document.versionHistory.length > 0 && (
+          <div className="version-history">
+            <h2>Version History</h2>
+            <div className="version-list">
+              {document.versionHistory.map((version, index) => (
+                <div key={index} className="version-item">
+                  <div className="version-header">
+                    <span className="version-number">{version.version}</span>
+                    <span className="version-date">{formatDate(version.date)}</span>
+                  </div>
+                  <div className="version-note">{version.note}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+        
         <div className="document-body">
           <pre>{document.content}</pre>
         </div>
